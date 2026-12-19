@@ -33,3 +33,14 @@ Listed on MCP marketplaces (e.g. MCPize) at **$9/month** subscription, with a **
 ## License
 
 MIT — see `LICENSE`.
+
+## Install (MCP clients)
+
+```bash
+# npm (once published)
+npx -y routing-optimizer-mcp
+# or from source
+git clone https://github.com/musestudio-ops/routing-optimizer-mcp && cd routing-optimizer-mcp && node server.js
+```
+
+Registry name: `io.github.musestudio-ops/routing-optimizer-mcp` (see `server.json`).

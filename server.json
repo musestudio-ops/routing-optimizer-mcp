@@ -1,0 +1,20 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.musestudio-ops/routing-optimizer-mcp",
+  "description": "CVRP routing solver + verifier MCP server for agents and logistics tools.",
+  "version": "1.1.0",
+  "repository": {
+    "url": "https://github.com/musestudio-ops/routing-optimizer-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "routing-optimizer-mcp",
+      "version": "1.1.0",
+      "transport": {
+        "type": "streamable-http"
+      }
+    }
+  ]
+}
