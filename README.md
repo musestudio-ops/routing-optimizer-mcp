@@ -44,3 +44,9 @@ git clone https://github.com/musestudio-ops/routing-optimizer-mcp && cd routing-
 ```
 
 Registry name: `io.github.musestudio-ops/routing-optimizer-mcp` (see `server.json`).
+
+## Try it on Glama
+
+[![musestudio-ops/routing-optimizer-mcp MCP server](https://glama.ai/mcp/servers/musestudio-ops/routing-optimizer-mcp/badges/score.svg)](https://glama.ai/mcp/servers/musestudio-ops/routing-optimizer-mcp)
+
+Listed on Glama: [Routing Optimizer (CVRP)](https://glama.ai/mcp/servers/musestudio-ops/routing-optimizer-mcp) — browse the tools and quality score there, or test the server online with the MCP Inspector before installing.
